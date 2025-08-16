@@ -13,6 +13,12 @@ This project implements a Swiggy Data Engineering Pipeline leveraging Snowflake 
 1. Scripting Language- SQL
 2. Snowflake UI
 
+## Snowflake Project Link 
+[Snowflake Code](https://app.snowflake.com/mhyucwn/ps25401/#/swiggy_data_project-f62HyVO5N)
+
+## Some Final Insights 
+![Final Insight](Final_Insights.png)
+
 
 
 
